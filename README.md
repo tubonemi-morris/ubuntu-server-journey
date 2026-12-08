@@ -55,6 +55,7 @@ Then I deleted the Windows partitions, made a new ext4 partition, and mounted it
 
 **Step 8: SSH and the final touches**
 I connected from my main laptop with SSH, dimmed the server's screen, and blocked sleep mode so it keeps running.
+
 <img width="721" height="121" alt="image" src="https://github.com/user-attachments/assets/cdb56f27-39bd-4c9c-9182-8c52c61ede71" />
 
 **What I learned**

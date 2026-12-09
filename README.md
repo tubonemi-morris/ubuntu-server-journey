@@ -74,3 +74,5 @@ Don't be afraid of errors. Search them, ask for help, and keep trying.
 
 What's next: securing the server (firewall and SSH keys), a Samba file share, and a web server, I'll write about them as I go.
 If you're also learning, feel free to comment with your own mistakes. I'd love to hear them.
+
+(https://github.com/tubonemi-morris/ubuntu-server-journey/blob/e6f1772f67a417d215c0100bb2e7d80f0ca38e16/part-2-securing-the-server.md)
